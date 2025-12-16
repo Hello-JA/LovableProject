@@ -1,0 +1,2 @@
+# LovableProject
+Prototype
